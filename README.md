@@ -1,128 +1,144 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=520&lines=Full+Stack+Developer;Scalable+Backend+Systems;B2B+API+%26+Payment+Integrations;AI-Powered+Automation+%26+RAG;TypeScript+%7C+Node.js+%7C+Python" alt="Typing SVG" />
-</div>
+# Hey, I'm Cem Levent Avcı 👋
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=cemlevent54&style=flat-square&color=6366F1" alt="Profile Views" />
-</div>
+[![Portfolio](https://img.shields.io/badge/-Portfolio-6366F1?style=flat-square&logo=googlechrome&logoColor=white)](https://cemleventavci.com.tr/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/leventavci54)
+[![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:cemlevent54@gmail.com)
 
----
-
-## 👋 About Me
-
-I'm **Cem Levent Avcı**, a **Full Stack Developer** focused on building scalable backend systems, complex B2B API integrations, and AI-powered automation solutions.
-
-My work centers on designing enterprise-grade architectures that solve real operational and integration challenges — from multi-bank payment infrastructures and travel-booking integrations to Kafka-based microservices, route-optimization algorithms, and computer-vision systems.
-
-- 🔭 Currently a **Full Stack Developer @ Optade Engineering**
-- ⚙️ Core stack: **TypeScript (Node.js / NestJS)**, **Next.js / React**, **Python (FastAPI)**, **PostgreSQL · MongoDB · Redis · Docker**
-- 🤖 Building **AI automations & RAG systems** with OpenAI APIs and prompt engineering
-- 🌐 Portfolio: **[cemleventavci.com.tr](https://cemleventavci.com.tr/)**
-- 📫 Reach me: **cemlevent54@gmail.com**
+Full-Stack & AI Software Engineer building scalable backends, route-optimization engines, computer-vision analytics and LLM-powered assistants. I like solving real operational problems end to end — from the database schema and API to the interface people actually use.
 
 ---
 
-## 💡 What I Build
+**Talking about Personal Stuffs:**
 
-- **Scalable backend architecture** — high-performance, modular services with NestJS, Node.js, FastAPI & Laravel
-- **B2B API & payment integrations** — multi-bank Virtual POS, 3D Secure, Stripe Connect, REST & SOAP services
-- **Microservices & event-driven systems** — Kafka, gRPC, queue-based processing (Redis/BullMQ), CQRS
-- **Travel & booking systems** — flight / hotel / tour integrations (real-time search, reservation, ticketing)
-- **AI, CV & automation** — RAG pipelines, OpenAI integrations, and computer-vision systems (PyTorch, OpenCV)
-- **Full-stack web apps** — fast, SEO-friendly interfaces with Next.js, React & TypeScript
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| **Travel & Booking Platform** | A travel-agency storefront that aggregates 5 supplier APIs into one catalog (Adapter/Strategy patterns), processes 3D Secure payments across multiple banks, and runs the whole business through a 20+ module admin panel — with ~70% faster load via caching. | Laravel · PHP · MySQL · Alpine.js · Docker |
-| **[Support Mate](https://github.com/cemlevent54/support-mate)** | A customer-support & ticketing platform on a microservices architecture — API Gateway, Auth, Ticket & Notification services communicating via Kafka (events) and gRPC (internal calls), with real-time chat over Socket.IO and CQRS-structured domains. | Node.js · FastAPI · Kafka · gRPC · MongoDB · Redis · Docker |
-| **[Visileaf](https://github.com/cemlevent54/visileaf)** | A low-light image-enhancement platform combining classical CV algorithms implemented from scratch (LIME via sparse solvers, Dark Channel Prior, Retinex) with deep-learning models (Zero-DCE, MIRNetv2, EnlightenGAN) — all comparable side by side. | Python · FastAPI · PyTorch · OpenCV · React |
-| **[Gesture-Controlled 3D Earth](https://github.com/yusufbockunn/Hand-Gesture-for-Digital-Twin-Navigation)** | Touchless human–computer interaction: navigate a full-scale, photorealistic 3D Earth using only webcam hand gestures — no mouse, no controller, no VR — as a hands-free interface for digital-twin and GIS navigation. | Python · MediaPipe · Unity · Cesium · UDP |
-
-🔎 **See more of my work →** [cemleventavci.com.tr/en/portfolio](https://cemleventavci.com.tr/en/portfolio)
+- 👨‍💻 Currently a **Full-Stack & AI Software Engineer @ Optade Engineering** — route optimization, vision analytics, the API gateway and the AI assistant layer
+- 🤖 Currently building **LLM assistants and no-code AI workflows** (memory, tool use, human-in-the-loop safeguards)
+- 🌱 Currently learning **agentic dev workflows** — skills, subagents and session handoff for AI coding tools
+- 💬 Ask me about **VRP / route optimization, multi-tenant backends, queue-based pipelines, LLM apps**
+- 🌐 Portfolio: [cemleventavci.com.tr](https://cemleventavci.com.tr/)
+- 📫 How to reach me: **cemlevent54@gmail.com**
 
 ---
 
-## 🛠️ Tech Stack
+## 🔧 What I Work With
 
-### Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,php" height="48" alt="TypeScript, JavaScript, Python, PHP" />
-</p>
+**Languages:** TypeScript, JavaScript, Python, PHP
 
-### Backend
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,fastapi,laravel" height="48" alt="NestJS, Node.js, Express, FastAPI, Laravel" />
-</p>
+**Backend & APIs:** Node.js, NestJS, Fastify, FastAPI, Laravel, REST, Kafka, gRPC, WebSocket
 
-### Frontend
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,vue,nuxtjs,tailwind,html,css" height="48" alt="Next.js, React, Vue, Nuxt, Tailwind, HTML5, CSS3" />
-</p>
+**Frontend:** React, Next.js, Vue / Nuxt, Tailwind
 
-### Databases & Infrastructure
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql,sqlite,supabase,docker,git,linux,postman" height="48" alt="PostgreSQL, MongoDB, Redis, MySQL, SQLite, Supabase, Docker, Git, Linux, Postman" />
-</p>
+**Data & Infra:** PostgreSQL, MongoDB, Redis, MySQL, Docker, Git, Linux
 
-### Messaging, Cloud & Payments
-<p align="left">
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
-  <img src="https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&logo=grpc&logoColor=white" alt="gRPC" />
-  <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO" />
-  <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" />
-  <img src="https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="AWS S3" />
-</p>
+**AI & Optimization:** OpenAI / Claude / Gemini APIs, RAG, prompt engineering, n8n, ALNS & exact-solver VRP, OSRM, OpenCV, PyTorch
 
-### AI, CV & Automation
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,unity" height="48" alt="PyTorch, TensorFlow, OpenCV, Unity" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white" alt="MediaPipe" />
-  <img src="https://img.shields.io/badge/Cesium-48A9DC?style=for-the-badge&logo=cesium&logoColor=white" alt="Cesium" />
-  <img src="https://img.shields.io/badge/RAG-5A67D8?style=for-the-badge" alt="RAG" />
-  <img src="https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=for-the-badge" alt="Prompt Engineering" />
-</p>
+## 🚀 What I'm Building
 
-### Also worked with
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,cpp,c,kotlin" height="48" alt="C#, .NET, Java, C++, C, Kotlin" />
-</p>
+- **AI assistant & workflow platform** — LLM assistant with memory and automations, plus a no-code workflow builder
+- **Route optimization engine** — multi-tenant vehicle routing service with a live planning UI
+- **Vision analytics** — camera-based footfall, heatmaps and alerts in real time
+
+## ⚙️ Backend Highlights
+
+- **Time-series modeling** — moved high-volume event data from a generic collection to native MongoDB time-series collections (compressed buckets, tag-based filtering), rolled out in stages: dual-write → read cutover → cleanup, with a verified backfill
+- **Ingest pipelines** — camera-sharded Redis queues, write coalescing, binary frame ingestion, automatic retry of failed batches
+- **Reporting** — pre-computed hourly/daily rollups via cron, reports built from single aggregation pipelines
+- **Jobs & caching** — BullMQ queues, Redis caching with pub/sub invalidation, NDJSON streaming for large result sets
+- **Real-time** — WebSocket live streams and SSE events
+- **Auth & platform** — refresh-token sessions on Redis, rate limiting, role/branch-based access, multi-tenant configuration, migration to Fastify
+- **Observability** — trace IDs across gateway, services and AI calls
 
 ---
 
-## 🔗 Connect With Me
+<details>
+  <summary><b>🧩 &nbsp;LLM apps & automation</b></summary>
+  <br/>
 
-<div align="center">
-  <a href="https://github.com/cemlevent54" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="https://linkedin.com/in/leventavci54" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://cemleventavci.com.tr/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=html" width="40" height="40" alt="Portfolio" />
-  </a>
-</div>
+- **Assistants** — persistent conversations, long-term memory, summaries, role-based settings, voice input
+- **Safe tool use** — confirmation for risky actions, rate limits, retries, traceable failures
+- **No-code workflows** — visual builder that chains data sources, AI steps and outputs, runs server-side with live status
+- **Orchestration** — graph-based agent flows with checkpoints, prompt caching, usage quotas, streamed responses
+- **Multi-provider** — OpenAI, Claude, Gemini and more behind one interface
+- **Agent tooling** — my own skill / subagent toolkit for AI-assisted development
 
----
+</details>
 
-## 📊 GitHub Stats
+<details>
+  <summary><b>💻 &nbsp;Main tech knowledge</b></summary>
+  <br/>
 
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=cemlevent54&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=6366F1&icon_color=6366F1&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cemlevent54&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=6366F1&text_color=FFFFFF&langs_count=8&include_all_commits=true" alt="Top Languages" />
-</div>
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6.svg?&style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-323330.svg?&style=flat&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/PYTHON-3776AB.svg?&style=flat&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/NODE.JS-339933.svg?&style=flat&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NESTJS-E0234E.svg?&style=flat&logo=nestjs&logoColor=white)
+![Fastify](https://img.shields.io/badge/FASTIFY-000000.svg?&style=flat&logo=fastify&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FASTAPI-009688.svg?&style=flat&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/REACT-20232A.svg?&style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/NEXT.JS-000000.svg?&style=flat&logo=nextdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/POSTGRES-316192.svg?&style=flat&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MONGODB-47A248.svg?&style=flat&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/REDIS-DC382D.svg?&style=flat&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/DOCKER-2496ED.svg?&style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/GIT-F05033.svg?&style=flat&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/LINUX-FCC624.svg?&style=flat&logo=linux&logoColor=black)
+![OpenAI](https://img.shields.io/badge/OPENAI-412991.svg?&style=flat&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/CLAUDE-D97757.svg?&style=flat&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/GEMINI-8E75B2.svg?&style=flat&logo=googlegemini&logoColor=white)
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cemlevent54&theme=react-dark&hide_border=true&bg_color=0D1117&color=6366F1&line=6366F1&point=FFFFFF" alt="Activity Graph" />
-</div>
+</details>
+
+<details>
+  <summary><b>🧠 &nbsp;Other knowledge, always learning</b></summary>
+  <br/>
+
+![Laravel](https://img.shields.io/badge/LARAVEL-FF2D20.svg?&style=flat&logo=laravel&logoColor=white)
+![Vue](https://img.shields.io/badge/VUE-4FC08D.svg?&style=flat&logo=vuedotjs&logoColor=white)
+![Nuxt](https://img.shields.io/badge/NUXT-00DC82.svg?&style=flat&logo=nuxtdotjs&logoColor=white)
+![Kafka](https://img.shields.io/badge/KAFKA-231F20.svg?&style=flat&logo=apachekafka&logoColor=white)
+![gRPC](https://img.shields.io/badge/GRPC-244C5A.svg?&style=flat&logo=grpc&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/SOCKET.IO-010101.svg?&style=flat&logo=socketdotio&logoColor=white)
+![Stripe](https://img.shields.io/badge/STRIPE-635BFF.svg?&style=flat&logo=stripe&logoColor=white)
+![AWS S3](https://img.shields.io/badge/AWS%20S3-569A31.svg?&style=flat&logo=amazons3&logoColor=white)
+![MySQL](https://img.shields.io/badge/MYSQL-4479A1.svg?&style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLITE-003B57.svg?&style=flat&logo=sqlite&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PYTORCH-EE4C2C.svg?&style=flat&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TENSORFLOW-FF6F00.svg?&style=flat&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OPENCV-5C3EE8.svg?&style=flat&logo=opencv&logoColor=white)
+![LangChain](https://img.shields.io/badge/LANGCHAIN-1C3C3C.svg?&style=flat&logo=langchain&logoColor=white)
+![n8n](https://img.shields.io/badge/N8N-EA4B71.svg?&style=flat&logo=n8n&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MEDIAPIPE-0097A7.svg?&style=flat&logo=mediapipe&logoColor=white)
+![Unity](https://img.shields.io/badge/UNITY-000000.svg?&style=flat&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120.svg?&style=flat&logo=csharp&logoColor=white)
+![Java](https://img.shields.io/badge/JAVA-007396.svg?&style=flat&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C.svg?&style=flat&logo=cplusplus&logoColor=white)
+![Kotlin](https://img.shields.io/badge/KOTLIN-7F52FF.svg?&style=flat&logo=kotlin&logoColor=white)
+
+</details>
+
+<details>
+  <summary><b>📂 &nbsp;Selected projects</b></summary>
+  <br/>
+
+- **[Support Mate](https://github.com/cemlevent54/support-mate)** — ticketing platform on microservices (Kafka, gRPC, Socket.IO)
+- **[Visileaf](https://github.com/cemlevent54/visileaf)** — low-light image enhancement: classic CV vs. deep learning
+- **[Gesture-Controlled 3D Earth](https://github.com/yusufbockunn/Hand-Gesture-for-Digital-Twin-Navigation)** — hand-gesture navigation for a 3D globe
+- **Travel & booking platform** — multi-supplier catalog, 3D Secure payments, admin panel
+
+More at **[cemleventavci.com.tr/en/portfolio](https://cemleventavci.com.tr/en/portfolio)**
+
+</details>
+
+<details>
+  <summary><b>⚙️ &nbsp;GitHub Statistics</b></summary>
+  <br/>
+  <p align="center">
+    <img height="160" src="https://github-readme-stats.vercel.app/api?username=cemlevent54&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=6366F1&icon_color=6366F1&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+    <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cemlevent54&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=6366F1&text_color=FFFFFF&langs_count=8&include_all_commits=true" alt="Top Languages" />
+  </p>
+</details>
+
+<hr/>
+
+<p align="center">
+  <sub>Most of my recent work lives in private company repositories, so this page shows only a slice of it.</sub>
+</p>
