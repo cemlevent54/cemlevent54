@@ -136,9 +136,3 @@ More at **[cemleventavci.com.tr/en/portfolio](https://cemleventavci.com.tr/en/po
     <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cemlevent54&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=6366F1&text_color=FFFFFF&langs_count=8&include_all_commits=true" alt="Top Languages" />
   </p>
 </details>
-
-<hr/>
-
-<p align="center">
-  <sub>Most of my recent work lives in private company repositories, so this page shows only a slice of it.</sub>
-</p>
