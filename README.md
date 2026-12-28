@@ -1,7 +1,7 @@
 # Hey, I'm Cem Levent Avcı 👋
 
-[![Portfolio](https://img.shields.io/badge/-Portfolio-6366F1?style=flat-square&logo=googlechrome&logoColor=white)](https://cemleventavci.com.tr/)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/leventavci54)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-6366F1?style=flat-square&logo=googlechrome&logoColor=white)](https://www.cemleventavci.com.tr/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square)](https://linkedin.com/in/leventavci54)
 [![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:cemlevent54@gmail.com)
 
 Full-Stack & AI Software Engineer building scalable backends, route-optimization engines, computer-vision analytics and LLM-powered assistants. I like solving real operational problems end to end — from the database schema and API to the interface people actually use.
@@ -46,7 +46,7 @@ Full-Stack & AI Software Engineer building scalable backends, route-optimization
 - **[Gesture-Controlled 3D Earth](https://github.com/yusufbockunn/Hand-Gesture-for-Digital-Twin-Navigation)** — hand-gesture navigation for a 3D globe
 - **Travel & booking platform** *(private)* — multi-supplier catalog, 3D Secure payments, admin panel
 
-More at **[cemleventavci.com.tr/en/portfolio](https://cemleventavci.com.tr/en/portfolio)**
+More at **[cemleventavci.com.tr/en/portfolio](https://www.cemleventavci.com.tr/en/portfolio)**
 
 ## ⚙️ Backend Highlights
 
@@ -93,7 +93,7 @@ More at **[cemleventavci.com.tr/en/portfolio](https://cemleventavci.com.tr/en/po
 ![Docker](https://img.shields.io/badge/DOCKER-2496ED.svg?&style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/GIT-F05033.svg?&style=flat&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/LINUX-FCC624.svg?&style=flat&logo=linux&logoColor=black)
-![OpenAI](https://img.shields.io/badge/OPENAI-412991.svg?&style=flat&logo=openai&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OPENAI-412991.svg?&style=flat)
 ![Claude](https://img.shields.io/badge/CLAUDE-D97757.svg?&style=flat&logo=anthropic&logoColor=white)
 ![Gemini](https://img.shields.io/badge/GEMINI-8E75B2.svg?&style=flat&logo=googlegemini&logoColor=white)
 
@@ -105,12 +105,12 @@ More at **[cemleventavci.com.tr/en/portfolio](https://cemleventavci.com.tr/en/po
 
 ![Laravel](https://img.shields.io/badge/LARAVEL-FF2D20.svg?&style=flat&logo=laravel&logoColor=white)
 ![Vue](https://img.shields.io/badge/VUE-4FC08D.svg?&style=flat&logo=vuedotjs&logoColor=white)
-![Nuxt](https://img.shields.io/badge/NUXT-00DC82.svg?&style=flat&logo=nuxtdotjs&logoColor=white)
+![Nuxt](https://img.shields.io/badge/NUXT-00DC82.svg?&style=flat&logo=nuxt&logoColor=white)
 ![Kafka](https://img.shields.io/badge/KAFKA-231F20.svg?&style=flat&logo=apachekafka&logoColor=white)
-![gRPC](https://img.shields.io/badge/GRPC-244C5A.svg?&style=flat&logo=grpc&logoColor=white)
+![gRPC](https://img.shields.io/badge/GRPC-244C5A.svg?&style=flat)
 ![Socket.IO](https://img.shields.io/badge/SOCKET.IO-010101.svg?&style=flat&logo=socketdotio&logoColor=white)
 ![Stripe](https://img.shields.io/badge/STRIPE-635BFF.svg?&style=flat&logo=stripe&logoColor=white)
-![AWS S3](https://img.shields.io/badge/AWS%20S3-569A31.svg?&style=flat&logo=amazons3&logoColor=white)
+![AWS S3](https://img.shields.io/badge/AWS%20S3-569A31.svg?&style=flat)
 ![MySQL](https://img.shields.io/badge/MYSQL-4479A1.svg?&style=flat&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLITE-003B57.svg?&style=flat&logo=sqlite&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PYTORCH-EE4C2C.svg?&style=flat&logo=pytorch&logoColor=white)
@@ -120,18 +120,9 @@ More at **[cemleventavci.com.tr/en/portfolio](https://cemleventavci.com.tr/en/po
 ![n8n](https://img.shields.io/badge/N8N-EA4B71.svg?&style=flat&logo=n8n&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MEDIAPIPE-0097A7.svg?&style=flat&logo=mediapipe&logoColor=white)
 ![Unity](https://img.shields.io/badge/UNITY-000000.svg?&style=flat&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120.svg?&style=flat&logo=csharp&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120.svg?&style=flat&logo=dotnet&logoColor=white)
 ![Java](https://img.shields.io/badge/JAVA-007396.svg?&style=flat&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C.svg?&style=flat&logo=cplusplus&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/KOTLIN-7F52FF.svg?&style=flat&logo=kotlin&logoColor=white)
 
-</details>
-
-<details>
-  <summary><b>⚙️ &nbsp;GitHub Statistics</b></summary>
-  <br/>
-  <p align="center">
-    <img height="160" src="https://github-readme-stats.vercel.app/api?username=cemlevent54&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=6366F1&icon_color=6366F1&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-    <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cemlevent54&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=6366F1&text_color=FFFFFF&langs_count=8&include_all_commits=true" alt="Top Languages" />
-  </p>
 </details>
