@@ -8,20 +8,18 @@ Full-Stack & AI Software Engineer building scalable backends, route-optimization
 
 ---
 
-**Talking about Personal Stuffs:**
+**A bit about me:**
 
 - 👨‍💻 Currently a **Full-Stack & AI Software Engineer @ Optade Engineering** — route optimization, vision analytics, the API gateway and the AI assistant layer
 - 🤖 Currently building **LLM assistants and no-code AI workflows** (memory, tool use, human-in-the-loop safeguards)
 - 🌱 Currently learning **agentic dev workflows** — skills, subagents and session handoff for AI coding tools
 - 💬 Ask me about **VRP / route optimization, multi-tenant backends, queue-based pipelines, LLM apps**
-- 🌐 Portfolio: [cemleventavci.com.tr](https://cemleventavci.com.tr/)
-- 📫 How to reach me: **cemlevent54@gmail.com**
 
 ---
 
 ## 🔧 What I Work With
 
-**Languages:** TypeScript, JavaScript, Python, PHP
+**Languages:** TypeScript, JavaScript, Python, Go, PHP
 
 **Backend & APIs:** Node.js, NestJS, Fastify, FastAPI, Laravel, REST, Kafka, gRPC, WebSocket
 
@@ -36,6 +34,19 @@ Full-Stack & AI Software Engineer building scalable backends, route-optimization
 - **AI assistant & workflow platform** — LLM assistant with memory and automations, plus a no-code workflow builder
 - **Route optimization engine** — multi-tenant vehicle routing service with a live planning UI
 - **Vision analytics** — camera-based footfall, heatmaps and alerts in real time
+
+## 📂 Selected Projects
+
+- **[Financial Tracking App](https://github.com/cemlevent54/financial-tracking-app)** — personal finance dashboard for net worth, investments and debts, with AI transaction entry from a sentence (Go, Next.js, PostgreSQL)
+- **[Moodify AI](https://github.com/cemlevent54/moodify-ai)** — chat about your mood, get a playlist saved to Spotify (ASP.NET, Gemini, PostgreSQL)
+- **[Support Mate](https://github.com/cemlevent54/support-mate)** — ticketing platform on microservices (Kafka, gRPC, Socket.IO)
+- **[Real-Time Ticket Booking API](https://github.com/cemlevent54/real-time-ticket-booking-api)** — seat reservation API that prevents double booking with DB constraints and transactions (Laravel)
+- **[Visileaf](https://github.com/cemlevent54/visileaf)** — low-light image enhancement: classic CV vs. deep learning (FastAPI, PyTorch, React)
+- **[Wood Anomaly Detection](https://github.com/cemlevent54/wood-anomaly-detection)** — surface defect detection on wood, from model training to web UI (PyTorch, FastAPI, React)
+- **[Gesture-Controlled 3D Earth](https://github.com/yusufbockunn/Hand-Gesture-for-Digital-Twin-Navigation)** — hand-gesture navigation for a 3D globe
+- **Travel & booking platform** *(private)* — multi-supplier catalog, 3D Secure payments, admin panel
+
+More at **[cemleventavci.com.tr/en/portfolio](https://cemleventavci.com.tr/en/portfolio)**
 
 ## ⚙️ Backend Highlights
 
@@ -69,6 +80,7 @@ Full-Stack & AI Software Engineer building scalable backends, route-optimization
 ![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6.svg?&style=flat&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JAVASCRIPT-323330.svg?&style=flat&logo=javascript&logoColor=F7DF1E)
 ![Python](https://img.shields.io/badge/PYTHON-3776AB.svg?&style=flat&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/GO-00ADD8.svg?&style=flat&logo=go&logoColor=white)
 ![Node.js](https://img.shields.io/badge/NODE.JS-339933.svg?&style=flat&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NESTJS-E0234E.svg?&style=flat&logo=nestjs&logoColor=white)
 ![Fastify](https://img.shields.io/badge/FASTIFY-000000.svg?&style=flat&logo=fastify&logoColor=white)
@@ -112,19 +124,6 @@ Full-Stack & AI Software Engineer building scalable backends, route-optimization
 ![Java](https://img.shields.io/badge/JAVA-007396.svg?&style=flat&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C.svg?&style=flat&logo=cplusplus&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/KOTLIN-7F52FF.svg?&style=flat&logo=kotlin&logoColor=white)
-
-</details>
-
-<details>
-  <summary><b>📂 &nbsp;Selected projects</b></summary>
-  <br/>
-
-- **[Support Mate](https://github.com/cemlevent54/support-mate)** — ticketing platform on microservices (Kafka, gRPC, Socket.IO)
-- **[Visileaf](https://github.com/cemlevent54/visileaf)** — low-light image enhancement: classic CV vs. deep learning
-- **[Gesture-Controlled 3D Earth](https://github.com/yusufbockunn/Hand-Gesture-for-Digital-Twin-Navigation)** — hand-gesture navigation for a 3D globe
-- **Travel & booking platform** — multi-supplier catalog, 3D Secure payments, admin panel
-
-More at **[cemleventavci.com.tr/en/portfolio](https://cemleventavci.com.tr/en/portfolio)**
 
 </details>
 
